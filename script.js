@@ -1,5 +1,9 @@
 const container = document.getElementById("container")
 
+let grid = createGrid(16)
+renderGrid(grid)
+checkSquares()
+
 
 
 function createGrid(size){
@@ -18,5 +22,16 @@ function renderGrid(html){
     container.innerHTML = html
 }
 
-let grid = createGrid(16)
-renderGrid(grid)
+function checkSquares(){
+    const squares = document.querySelectorAll(".div-col")
+    squares.forEach(square => {
+        square.addEventListener('mouseenter', ()=>{
+            square.classList.add("black")
+        })
+    })
+
+
+}
+
+
+

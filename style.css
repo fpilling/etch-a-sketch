@@ -24,3 +24,7 @@ body{
     border: 1px solid gray;
     flex: 1;
 }
+
+.black{
+    background-color: #000000;
+}
